@@ -49,7 +49,7 @@ const faqs = [
   },
   {
     q: "Which parts of Chennai does the doctor-led team cover?",
-    a: "Coverage spans Chennai town and surrounding communes including Lawspet, Muthialpet, Reddiarpalayam, Ozhukarai, Ariyankuppam, Villianur and nearby tamil nadu areas"
+    a: "Coverage spans South and West Chennai, including Porur, OMR, Sholinganallur, Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar, Vadapalani, West Mambalam and Mylapore."
   },
   {
     q: "What happens if my condition changes suddenly?",
@@ -132,15 +132,15 @@ export default function IntegratedDoctorLedTeam() {
           <div className="idl-trust-mini">
             <div className="idl-avatars">
               <img
-                src="https://i.pravatar.cc/100?img=15"
+                src="/avatar-dr-yogesh.jpg"
                 alt="doctor"
               />
               <img
-                src="https://i.pravatar.cc/100?img=16"
+                src="/avatar-nurse.jpg"
                 alt="nurse"
               />
               <img
-                src="https://i.pravatar.cc/100?img=33"
+                src="/avatar-therapist.jpg"
                 alt="therapist"
               />
             </div>

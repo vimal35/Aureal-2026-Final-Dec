@@ -1,9 +1,10 @@
 import React, { useState } from "react";
 import "./LivingAlone.css";
+import ServiceIcon from "../components/ServiceIcons";
 
 const Yk = [
   {
-    icon: `checkin`,
+    icon: `svc-checkin`,
     title: `Regular Daily or Scheduled Check-Ins`,
     text: `A consistent visit or contact routine ensures that a missed check-in is noticed and followed up, rather than going unseen.`,
   },
@@ -78,7 +79,7 @@ const Qk = [
   },
   {
     q: `Which areas around Chennai are covered?`,
-    a: `Coverage includes Chennai town and surrounding areas such as White Town, Muthialpet, Lawspet, Reddiarpalayam, Ozhukarai, and Ariyankuppam.`,
+    a: `Coverage includes South and West Chennai, including Porur, OMR, Sholinganallur, Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar, Vadapalani, West Mambalam and Mylapore.`,
   },
 ];
 
@@ -102,16 +103,24 @@ const $k = [
 ];
 
 const eA = [
-  `Chennai Town`,
-  `White Town`,
-  `Muthialpet`,
-  `Lawspet`,
-  `Reddiarpalayam`,
-  `Ozhukarai`,
-  `Ariyankuppam`,
+  `Chennai South`,
+  `Chennai West`,
+  `Porur`,
+  `OMR`,
+  `Sholinganallur`,
+  `Semmancheri`,
+  `Padur`,
+  `Nanganallur`,
+  `Adambakkam`,
+  `Madipakkam`,
+  `Adyar`,
+  `Vadapalani`,
+  `West Mambalam`,
+  `Mylapore`,
 ];
 
 const C_tA = ({ name: e }) => {
+  if (String(e).startsWith("svc-")) return <ServiceIcon name={e} />;
   let t = {
     viewBox: `0 0 24 24`,
     fill: `none`,
@@ -256,7 +265,7 @@ const LivingAlone = () => {
                 <span className="la-stat__label">Clear Escalation Pathway</span>
               </div>
               <div className="la-stat">
-                <span className="la-stat__num">7+</span>
+                <span className="la-stat__num">12+</span>
                 <span className="la-stat__label">Areas Across Chennai</span>
               </div>
             </div>

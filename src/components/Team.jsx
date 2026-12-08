@@ -9,28 +9,28 @@ const teamMembers = [
     name: "Dr. Sanjay Saravanan",
     position: "Founder & CEO",
     degree: "MBBS, PGDMLE, MBA (HA)",
-    image: "/dr-sanjay.png",
+    image: "/dr-sanjay-round.jpg",
   },
   {
     id: 2,
     name: "Dr. Ratna Pratap",
     position: "Cofounder & COO",
     degree: "MBBS, MBA (HA)",
-    image: "/dr-ratna.png",
+    image: "/dr-ratna-round.jpg",
   },
   {
     id: 3,
     name: "Dr. Anoop Thankachan",
     position: "Cofounder & CGSO",
     degree: "MBBS, M.Sc AGMP (UK)",
-    image: "/dr-anoop.png",
+    image: "/dr-anoop-round.jpg",
   },
   {
     id: 4,
     name: "Dr. Yogesh",
     position: "Medical Superintendent",
     degree: "MBBS, PGDMLE, MBA (HA)",
-    image: "/dr-YOGESH.png",
+    image: "/dr-YOGESH-round.jpg",
   },
 ];
 
@@ -54,7 +54,7 @@ const cardVariants = {
 
 const Team = () => {
   return (
-    <section className="team-section">
+    <section className="team-section home-team">
       <div className="team-bg-orb team-bg-orb-one"></div>
       <div className="team-bg-orb team-bg-orb-two"></div>
 

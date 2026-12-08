@@ -19,6 +19,7 @@ const nodes = [
     body: "Expert doctor home consultations.",
     accent: "#1f6b47",
     image: "/Specialist Doctor Visits.jpg",
+    position: "35% 50%",
   },
   {
     id: "caregivers",
@@ -45,7 +46,8 @@ const nodes = [
     title: "Integrated Rehabilitation",
     body: "Physiotherapy, speech therapy, OT.",
     accent: "#1f6b47",
-    image: "/Integrated Rehabilitation.jpg",
+    image: "/well3.jpg",
+    position: "35% 50%",
   },
   {
     id: "nutrition",
@@ -107,7 +109,14 @@ function NodeArt({ node }) {
     return <ShieldArt />;
   }
 
-  return <img src={node.image} alt="" loading="lazy" />;
+  return (
+    <img
+      src={node.image}
+      alt=""
+      loading="lazy"
+      style={node.position ? { objectPosition: node.position } : undefined}
+    />
+  );
 }
 
 function BenefitIcon({ type }) {
@@ -358,8 +367,8 @@ function Care() {
             <div className="core-disc">
               <div className="core-photo">
                 <img
-                  src="/dr-sanjay.png"
-                  alt="Patient receiving compassionate home healthcare"
+                  src="/multi1.jpg"
+                  alt="Doctors reviewing a patient's X-ray together"
                 />
                 <div className="core-photo-shine" />
               </div>

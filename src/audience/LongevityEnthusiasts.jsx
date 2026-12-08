@@ -78,7 +78,7 @@ const Ik = [
   },
   {
     q: `Is the wellness and longevity program available across Chennai?`,
-    a: `Yes. Aureal Healthcare offers doctor-led wellness and longevity support across Chennai town and surrounding locations, including White Town, Lawspet, Muthialpet, Reddiarpalayam, and Ozhukarai.`,
+    a: `Yes. Aureal Healthcare offers doctor-led wellness and longevity support across South and West Chennai, including Porur, OMR, Sholinganallur, Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar, Vadapalani, West Mambalam and Mylapore.`,
   },
 ];
 
@@ -102,13 +102,20 @@ const Lk = [
 ];
 
 const Rk = [
-  `Chennai Town`,
-  `White Town`,
-  `Lawspet`,
-  `Muthialpet`,
-  `Reddiarpalayam`,
-  `Ozhukarai`,
-  `Ariyankuppam`,
+  `Chennai South`,
+  `Chennai West`,
+  `Porur`,
+  `OMR`,
+  `Sholinganallur`,
+  `Semmancheri`,
+  `Padur`,
+  `Nanganallur`,
+  `Adambakkam`,
+  `Madipakkam`,
+  `Adyar`,
+  `Vadapalani`,
+  `West Mambalam`,
+  `Mylapore`,
 ];
 
 const C_zk = ({ name: e }) => {
@@ -247,7 +254,7 @@ const LongevityEnthusiasts = () => {
                 <span>Personalized Health Planning</span>
               </div>
               <div>
-                <strong>7+</strong>
+                <strong>12+</strong>
                 <span>Areas Across Chennai</span>
               </div>
             </div>

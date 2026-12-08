@@ -10,7 +10,7 @@ const faqs = [
   },
   {
     q: "Can I book a home visit doctor in Chennai through Aureal Healthcare?",
-    a: "Yes — a home visit doctor is available across Chennai town and the surrounding communes, with the same doctor-led record used whether the consultation happens at home or in-clinic."
+    a: "Yes — a home visit doctor is available across South and West Chennai, with the same doctor-led record used whether the consultation happens at home or in-clinic."
   },
   {
     q: "How is this different from booking a single home doctor visit?",
@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "Which areas of Chennai are covered?",
-    a: "Coverage spans Chennai town and surrounding areas including White Town, Muthialpet, Lawspet, Reddiarpalayam, Ozhukarai, Ariyankuppam, and Villianur — ask your care coordinator to confirm coverage for your exact address."
+    a: "Coverage spans South and West Chennai, including Porur, OMR, Sholinganallur, Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar, Vadapalani, West Mambalam and Mylapore — ask your care coordinator to confirm coverage for your exact address."
   },
   {
     q: "How quickly can a multi-specialty consultation be arranged?",
@@ -105,21 +105,21 @@ export default function MultiSpecialtyConsultations() {
           <div className="msc-trust-row">
             <div className="avatars">
               <img
-                src="https://i.pravatar.cc/100?img=12"
+                src="/avatar-dr-sanjay.jpg"
                 alt="doctor"
               />
               <img
-                src="https://i.pravatar.cc/100?img=32"
+                src="/avatar-dr-ratna.jpg"
                 alt="doctor"
               />
               <img
-                src="https://i.pravatar.cc/100?img=8"
+                src="/avatar-dr-anoop.jpg"
                 alt="doctor"
               />
             </div>
 
             <p>
-              Trusted by families across Chennai & Chennai
+              Trusted by families across Chennai & Pondicherry
             </p>
           </div>
         </div>
@@ -208,9 +208,9 @@ export default function MultiSpecialtyConsultations() {
                 The specialist network is accessible either at home or
                 in-clinic, with the same doctor-led record following the
                 patient regardless of where the consultation happens — a
-                distinction that matters across Chennai town, White Town,
-                Muthialpet, Lawspet, Reddiarpalayam, Ozhukarai, and
-                Ariyankuppam, where travel itself can be a barrier to getting
+                distinction that matters across Porur, OMR, Sholinganallur,
+                Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar,
+                Vadapalani, West Mambalam and Mylapore, where travel itself can be a barrier to getting
                 the right care quickly.
               </p>
             </div>
@@ -350,8 +350,8 @@ export default function MultiSpecialtyConsultations() {
                 <h4>Consultation Delivery</h4>
 
                 <p>
-                  Consultations happen at home or in-clinic across Chennai
-                  and surrounding communes, based on the patient's condition
+                  Consultations happen at home or in-clinic across South
+                  and West Chennai, based on the patient's condition
                   and preference.
                 </p>
               </div>
@@ -403,7 +403,7 @@ export default function MultiSpecialtyConsultations() {
                 exists specifically to close that gap — one physician-owned
                 care plan, one shared record, and every specialist working
                 inside the same coordinated structure, whether the patient is
-                seen in Chennai town or in the surrounding communes.
+                seen in Adyar, OMR, Porur or anywhere across South and West Chennai.
               </p>
 
               <ul className="msc-check-list">
@@ -415,8 +415,8 @@ export default function MultiSpecialtyConsultations() {
               </ul>
 
               <div className="msc-note">
-                Whether the patient is seen in Chennai town or surrounding
-                communes — coordination stays intact.
+                Wherever the patient is seen across South and West Chennai
+                — coordination stays intact.
               </div>
             </div>
 

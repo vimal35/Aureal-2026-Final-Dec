@@ -147,7 +147,7 @@ const faqs = [
   },
   {
     q: "Are these modalities available across all of Chennai?",
-    a: "Yes — therapeutic modalities are delivered at home across Chennai town and surrounding areas as part of the broader home physiotherapy service.",
+    a: "Yes — therapeutic modalities are delivered at home across South and West Chennai as part of the broader home physiotherapy service.",
   },
   {
     q: "Will my pain management be coordinated with my doctor?",

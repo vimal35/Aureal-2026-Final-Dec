@@ -102,7 +102,7 @@ const programs = [
     startDate: "Starts August 2026",
     deliveryMode: "100% Online",
     image:
-      "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1000&q=90",
+      "/slider2.jpg",
     highlights: [
       "Vitals Monitoring",
       "Hygiene & Comfort Care",
@@ -152,7 +152,7 @@ const programs = [
     startDate: "Starts August 2026",
     deliveryMode: "100% Online",
     image:
-      "https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=1000&q=90",
+      "/bc3.jpg",
     highlights: [
       "Feeding & Lactation Support",
       "Growth Monitoring",
@@ -177,7 +177,7 @@ const programs = [
     startDate: "Starts August 2026",
     deliveryMode: "100% Online",
     image:
-      "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1000&q=90",
+      "/bc2.jpg",
     highlights: [
       "Chronic Childhood Conditions",
       "Complex Home-Care Protocols",
@@ -252,7 +252,7 @@ const programs = [
     startDate: "Starts August 2026",
     deliveryMode: "100% Online",
     image:
-      "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=1000&q=90",
+      "/multi2.jpg",
     highlights: [
       "SBAR Handover",
       "Empathetic Family Communication",

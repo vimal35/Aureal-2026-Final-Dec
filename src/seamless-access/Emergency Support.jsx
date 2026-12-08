@@ -94,7 +94,7 @@ const emergencyFaqs = [
   },
   {
     q: "Is 24/7 support available across all of Chennai?",
-    a: "Yes — teleconsultation is available across Chennai town and surrounding areas for patients on a Aureal Healthcare plan.",
+    a: "Yes — teleconsultation is available across South and West Chennai for patients on a Aureal Healthcare plan.",
   },
   {
     q: "How is an ambulance arranged if one is needed after hours?",

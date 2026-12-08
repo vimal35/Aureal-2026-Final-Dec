@@ -63,7 +63,7 @@ const homeFaqs = [
   },
   {
     q: "Which parts of Chennai are covered for home nursing care?",
-    a: "Coverage spans Chennai town and surrounding areas including White Town, Muthialpet, Lawspet, Reddiarpalayam, Ozhukarai, and Ariyankuppam.",
+    a: "Coverage spans South and West Chennai, including Porur, OMR, Sholinganallur, Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar, Vadapalani, West Mambalam and Mylapore.",
   },
   {
     q: "What happens if the nurse notices a concerning change in the patient?",

@@ -49,7 +49,7 @@ const faqs = [
   },
   {
     q: "Can this service coordinate with a hospital outside Chennai?",
-    a: "Yes — the home recovery plan can be built around a discharge summary from any hospital, with the home care itself delivered across Chennai town and surrounding areas."
+    a: "Yes — the home recovery plan can be built around a discharge summary from any hospital, with the home care itself delivered across South and West Chennai."
   },
   {
     q: "What is included in a discharge-to-home care plan?",

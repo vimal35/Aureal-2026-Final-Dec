@@ -1,0 +1,55 @@
+
+/* ------------------------------------------------------------------
+   Justified body copy, site-wide.
+   Zero-specificity, so any component that sets its own alignment
+   (labels, node captions, etc.) keeps it.
+------------------------------------------------------------------- */
+:where(p, li, blockquote, dd, figcaption):where(:not(nav *, header *, button *, [class*="float"] *, [class*="badge"] *, [class*="pill"] *, [class*="chip"] *)) {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+/* Copy that was centred stays visually centred: lines are justified
+   and the final (or only) line sits in the middle. */
+.fla-container > p, .fla-step > p, .geri-container > p, .geri-step > p,
+.la-container > p, .la-step > p, .longevity-container > p, .longevity-step > p,
+.nbc-container > p, .nbc-step > p, .palli-container > p, .palli-step > p,
+.periop-container > p, .periop-step > p, .sole-container > p,
+.sole-section-head--center p, .wpc-ct-head > p, .section-heading > div > p,
+.apt-stat-block > p, .dropzone > p, .cta-section .container > div > p,
+.acd-cta-inner > p, .team-degrees > li, .cnr-section-head.center .cnr-section-sub,
+p.ac-sub, p.apt-hero-sub, p.apt-steps-sub, p.cta__text, p.faq-subtitle, p.faq-trust,
+p.fla-lead, p.geri-lead, p.la-lead, p.nbc-lead, p.palli-lead, p.periop-lead,
+p.partner-subtitle, p.section-subtitle, p.soc__dockLabel, p.stat-label, p.stp__desc,
+p.team-degree, p.team-description, p.team-role, p.tmod-head-sub, p.tst-subtitle,
+p.pm_hint {
+  text-align: justify !important;
+  text-align-last: center !important;
+}
+
+@media (min-width: 641px) {
+  .sole-timeline-content > p {
+    text-align: justify !important;
+    text-align-last: center !important;
+  }
+}
+
+@media (min-width: 861px) {
+  .wpc-ct-node > div > p {
+    text-align: justify !important;
+    text-align-last: center !important;
+  }
+}
+
+@media (max-width: 560px) {
+  .tmod-combined-card > div > p {
+    text-align: justify !important;
+    text-align-last: center !important;
+  }
+}
+
+p.card-desc {
+  text-align: justify !important;
+}

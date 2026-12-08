@@ -40,7 +40,7 @@ const includedData = [
 const faqs = [
   {
     q: "Is home blood collection available across Chennai?",
-    a: "Yes — home blood collection and other diagnostic services are available across Chennai town and surrounding areas as part of a doctor-led care plan.",
+    a: "Yes — home blood collection and other diagnostic services are available across South and West Chennai as part of a doctor-led care plan.",
   },
   {
     q: "Who reviews my test results?",
@@ -132,10 +132,10 @@ export default function AdvancedDiagnostics() {
           <div className="advd-loc-tags">
             <span>Home blood test near me Chennai</span>
             <span>ECG at home Chennai</span>
-            <span>White Town</span>
-            <span>Lawspet</span>
-            <span>Muthialpet</span>
-            <span>Ozhukarai</span>
+            <span>Adyar</span>
+            <span>OMR</span>
+            <span>Porur</span>
+            <span>Mylapore</span>
           </div>
         </div>
 

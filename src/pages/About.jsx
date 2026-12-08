@@ -392,33 +392,33 @@ const AboutUs = () => {
       name: `Dr. Sanjay Saravanan`,
       role: `Founder & CEO`,
       degrees: [`MBBS`, `PGDMLE`, `MBA (HA)`],
-      image: `/dr-sanjay.png`,
+      image: `/dr-sanjay.jpg`,
       linkedin: `#`,
-      bio: `Drives Aureal Healthcare vision — translating frontline physician experience into a structured, specialist-led model of home-based precision care.`,
+      bio: `Drives the Aureal Healthcare vision, turning frontline physician experience into a structured, specialist-led model of precision care in the patient's home.`,
     },
     {
       name: `Dr. Ratna Pratap`,
       role: `Cofounder & COO`,
       degrees: [`MBBS`, `MBA (HA)`],
-      image: `/dr-ratna.png`,
+      image: `/dr-ratna.jpg`,
       linkedin: `#`,
-      bio: `Leads operations and care delivery — building the systems, teams and clinical governance that make hospital-grade outcomes repeatable at home.`,
+      bio: `Leads operations and care delivery, building the systems, teams and clinical governance that make hospital-grade outcomes consistently repeatable in every home.`,
     },
     {
       name: `Dr. Anoop Thankachan`,
       role: `Cofounder & CGSO`,
       degrees: [`MBBS`, `M.Sc AGMP (UK)`],
-      image: `/dr-anoop.png`,
+      image: `/dr-anoop.jpg`,
       linkedin: `#`,
-      bio: `Shapes global strategy and standards — aligning Aureal Healthcare pathways with international frameworks in geriatric and preventive medicine.`,
+      bio: `Shapes global strategy and clinical standards, aligning Aureal Healthcare care pathways with leading international frameworks in geriatric and preventive medicine.`,
     },
     {
       name: `Dr. Yogesh`,
-      role: `MEDICAL SUPERINTENDENT`,
-      degrees: [`MBBS , PGDMLE , MBA (HA)`],
-      image: `/dr-YOGESH.png`,
+      role: `Medical Superintendent`,
+      degrees: [`MBBS`, `PGDMLE`, `MBA (HA)`],
+      image: `/dr-YOGESH.jpg`,
       linkedin: `#`,
-      bio: `Spearheading clinical operations and quality standards at Aureal Healthcare to bring dependable, high-grade medical management directly into the patient's home.`,
+      bio: `Spearheads clinical operations and care quality, bringing dependable, high-grade medical management and safe, consistent everyday care into the patient's home.`,
     },
   ];
   let i = [
@@ -606,8 +606,8 @@ const AboutUs = () => {
           <div className="stats-grid">
             <ScrollReveal delay={0.75} direction="up" className="stat-item">
               <StatNumber target={5} />
-              <p className="stat-label">Centre</p>
-              <span>Chennai • Kottayam • Kochi • Chennai • Bangalore</span>
+              <p className="stat-label">Centres</p>
+              <span>Chennai • Bangalore • Pondicherry • Kochi • Kottayam</span>
             </ScrollReveal>
             <ScrollReveal delay={0.9} direction="up" className="stat-item">
               <StatNumber target={100} suffix="%" />

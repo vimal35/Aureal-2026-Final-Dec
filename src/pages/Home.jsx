@@ -18,14 +18,14 @@ function Home() {
   return (
     <section >      
       <HomeHero />
+      <Care />
 
       <Partner />
       <MainServices />
       <Why />
       <Slider />
       {/* <Programs /> */}
-        <Team />
-        <Care />
+      <Team />
       <Testimonials />
       <FAQ />
       <Emerycontact />

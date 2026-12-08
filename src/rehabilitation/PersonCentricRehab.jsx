@@ -59,7 +59,7 @@ const rehabFaqs = [
   },
   {
     q: "Which areas of Chennai offer home physiotherapy?",
-    a: "Home physiotherapy is available across Chennai town and surrounding areas including White Town, Muthialpet, Lawspet, Reddiarpalayam, Ozhukarai, and Ariyankuppam.",
+    a: "Home physiotherapy is available across South and West Chennai, including Porur, OMR, Sholinganallur, Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar, Vadapalani, West Mambalam and Mylapore.",
   },
   {
     q: "How often will the physiotherapist visit?",
@@ -146,10 +146,10 @@ export default function PersonCentricRehab() {
 
               <div className="pcr-location-tags">
                 <span>Physiotherapy at home Chennai</span>
-                <span>White Town</span>
-                <span>Lawspet</span>
-                <span>Muthialpet</span>
-                <span>Ariyankuppam</span>
+                <span>Adyar</span>
+                <span>OMR</span>
+                <span>Porur</span>
+                <span>Mylapore</span>
               </div>
 
             </div>
@@ -161,6 +161,7 @@ export default function PersonCentricRehab() {
                 <img
                   className="pcr-main-img"
                   src="/person1.jpg"
+                  style={{ objectPosition: "20% 50%" }}
                   alt="Physiotherapy at home in Chennai"
                 />
 

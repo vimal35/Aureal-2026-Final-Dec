@@ -99,7 +99,7 @@ const mA = [
   },
   {
     q: `Is postnatal care available across Chennai?`,
-    a: `Yes — mother and baby care is available across Chennai town and surrounding areas such as White Town, Muthialpet, Lawspet, Reddiarpalayam, and Ozhukarai.`,
+    a: `Yes — mother and baby care is available across South and West Chennai, including Porur, OMR, Sholinganallur, Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar, Vadapalani, West Mambalam and Mylapore.`,
   },
 ];
 
@@ -123,12 +123,20 @@ const hA = [
 ];
 
 const gA = [
-  `Chennai Town`,
-  `White Town`,
-  `Muthialpet`,
-  `Lawspet`,
-  `Reddiarpalayam`,
-  `Ozhukarai`,
+  `Chennai South`,
+  `Chennai West`,
+  `Porur`,
+  `OMR`,
+  `Sholinganallur`,
+  `Semmancheri`,
+  `Padur`,
+  `Nanganallur`,
+  `Adambakkam`,
+  `Madipakkam`,
+  `Adyar`,
+  `Vadapalani`,
+  `West Mambalam`,
+  `Mylapore`,
 ];
 
 const C__A = ({ name: e }) => {

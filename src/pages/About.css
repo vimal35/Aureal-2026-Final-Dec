@@ -82,6 +82,11 @@
   overflow:hidden;
 }
 
+/* no trailing gap after the last word, so centred headings sit truly centred */
+.au-page .split-word:last-child {
+  margin-right:0;
+}
+
 .au-page .split-word>span {
   color:inherit;
   transform-origin:bottom;
@@ -293,6 +298,11 @@
 
 .au-page .about-content p:last-child {
   margin-bottom:0;
+}
+
+/* each paragraph sits in its own reveal wrapper: space the wrappers */
+.au-page .about-content > * + * {
+  margin-top:22px;
 }
 
 .au-page .about-content p:first-child {
@@ -747,6 +757,9 @@
   margin-bottom:20px;
   font-size:.8rem;
   line-height:1.66;
+  text-align:justify;
+  text-align-last:center;
+  min-height:calc(1.66em * 5);
 }
 
 .au-page .team-link {
@@ -1478,4 +1491,49 @@
   overflow:hidden;
   color:var(--target-black)!important;
   background:radial-gradient(circle at 8% 4%,#d4af371a,#0000 30%),radial-gradient(circle at 94% 12%,#0b4f3512,#0000 32%),radial-gradient(circle at 48% 96%,#d4af370f,#0000 36%),linear-gradient(#fffdf8 0%,#fbf7ed 48%,#f6efdf 100%)!important;
+}
+
+/* Desktop: 3 + 2 layout, with the last two cards centred under the first row */
+@media (width>1100px) {
+  .au-page .why-grid {
+    grid-template-columns:repeat(6,minmax(0,1fr));
+  }
+  .au-page .why-grid > * {
+    grid-column:span 2;
+  }
+  .au-page .why-grid > :nth-child(4):nth-last-child(2) {
+    grid-column:2 / span 2;
+  }
+  .au-page .why-grid > :nth-child(5):last-child {
+    grid-column:4 / span 2;
+  }
+}
+
+/* Founding team: every card lines up row for row.
+   Name, role and degree pills each stay on one line; bios share one height. */
+.au-page .team-name {
+  white-space:nowrap;
+  font-size:clamp(.92rem, 1.25vw, 1.1rem);
+}
+
+.au-page .team-role {
+  white-space:nowrap;
+  letter-spacing:.06em;
+  font-size:clamp(9.5px, .8vw, 11px);
+}
+
+.au-page .team-degrees {
+  flex-wrap:nowrap;
+  gap:4px;
+}
+
+.au-page .team-degrees li {
+  padding:4px 7px;
+  font-size:clamp(9.5px, .78vw, 11px);
+}
+
+.au-page .team-bio {
+  hyphens:manual;
+  -webkit-hyphens:manual;
+  min-height:calc(1.66em * 6);
 }

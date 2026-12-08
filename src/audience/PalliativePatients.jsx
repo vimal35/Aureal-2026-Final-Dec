@@ -1,29 +1,30 @@
 import React, { useState } from "react";
 import "./PalliativePatients.css";
+import ServiceIcon from "../components/ServiceIcons";
 
 const Tk = [
   {
-    icon: `symptom`,
+    icon: `svc-symptom`,
     title: `Physician-Led Symptom & Pain Management`,
     text: `A doctor actively manages pain and other symptoms, adjusting the plan as the patient's condition changes.`,
   },
   {
-    icon: `comfort`,
+    icon: `svc-holistic`,
     title: `Holistic Comfort Care`,
     text: `Care extends beyond medical management to physical comfort, positioning, and general well-being.`,
   },
   {
-    icon: `emotional`,
+    icon: `svc-emotional`,
     title: `Emotional & Family Support`,
     text: `Support is extended to the family as well as the patient, recognizing the emotional weight serious illness carries for everyone involved.`,
   },
   {
-    icon: `coordination`,
+    icon: `svc-coordination`,
     title: `Coordination with Existing Treatment`,
     text: `Where the patient is also receiving other treatment, palliative care is coordinated alongside it rather than replacing it.`,
   },
   {
-    icon: `dignity`,
+    icon: `svc-dignityDaily`,
     title: `Dignity-Centered Daily Care`,
     text: `Daily care routines are delivered with attention to the patient's dignity and personal preferences, not just clinical tasks.`,
   },
@@ -66,7 +67,7 @@ const Ok = [
   },
   {
     q: `Can palliative care be provided at home in Chennai?`,
-    a: `Yes — Aureal Healthcare provides doctor-led palliative care at home across Chennai town and surrounding areas, focused on comfort, symptom management, and family support.`,
+    a: `Yes — Aureal Healthcare provides doctor-led palliative care at home across South and West Chennai, focused on comfort, symptom management, and family support.`,
   },
   {
     q: `Does starting palliative care mean stopping other treatment?`,
@@ -82,7 +83,7 @@ const Ok = [
   },
   {
     q: `Which areas around Chennai are covered for palliative care?`,
-    a: `Coverage includes Chennai town and surrounding areas such as White Town, Muthialpet, Lawspet, Reddiarpalayam, and Ozhukarai.`,
+    a: `Coverage includes South and West Chennai, including Porur, OMR, Sholinganallur, Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar, Vadapalani, West Mambalam and Mylapore.`,
   },
 ];
 
@@ -106,15 +107,24 @@ const kk = [
 ];
 
 const Ak = [
-  `Chennai Town`,
-  `White Town`,
-  `Muthialpet`,
-  `Lawspet`,
-  `Reddiarpalayam`,
-  `Ozhukarai`,
+  `Chennai South`,
+  `Chennai West`,
+  `Porur`,
+  `OMR`,
+  `Sholinganallur`,
+  `Semmancheri`,
+  `Padur`,
+  `Nanganallur`,
+  `Adambakkam`,
+  `Madipakkam`,
+  `Adyar`,
+  `Vadapalani`,
+  `West Mambalam`,
+  `Mylapore`,
 ];
 
 const C_jk = ({ name: e }) => {
+  if (String(e).startsWith("svc-")) return <ServiceIcon name={e} />;
   let t = {
     viewBox: `0 0 24 24`,
     fill: `none`,
@@ -264,7 +274,7 @@ const PalliativePatients = () => {
             </div>
             <div className="palli-hero__float-card">
               <span className="palli-hero__float-icon">
-                <C_jk name="heart" />
+                <C_jk name="svc-dignityComfort" />
               </span>
               <div>
                 <strong>Dignity & Comfort First</strong>
@@ -315,8 +325,8 @@ const PalliativePatients = () => {
               the whole household, not just the patient.
             </p>
             <p className="palli-text">
-              For families across Chennai town, White Town, Muthialpet, Lawspet, Reddiarpalayam,
-              and Ozhukarai, receiving this care at home — in a familiar, comfortable setting — is
+              For families across Porur, OMR, Sholinganallur, Adyar, Vadapalani, Mylapore and
+              the rest of South and West Chennai, receiving this care at home — in a familiar, comfortable setting — is
               often what patients and families want most, and this doctor-led structure makes that
               genuinely safe to do.
             </p>

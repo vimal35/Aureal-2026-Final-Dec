@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import "./SoleCaregiver.css";
+import ServiceIcon from "../components/ServiceIcons";
 
 const rA = [
   {
@@ -10,13 +11,13 @@ const rA = [
   },
   {
     number: `02`,
-    icon: `continuity`,
+    icon: `svc-continuity`,
     title: `Seamless Care Continuity`,
     text: `Respite staff work from the patient's existing doctor-led care plan, so temporary support does not mean starting over or changing the approach.`,
   },
   {
     number: `03`,
-    icon: `doctor`,
+    icon: `svc-oversight`,
     title: `Physician Oversight Continues`,
     text: `The overseeing physician's care plan and accountability remain in place even when the primary family caregiver steps away.`,
   },
@@ -103,7 +104,7 @@ const oA = [
   },
   {
     q: `Is respite care available across Chennai?`,
-    a: `Yes. Respite support is available across Chennai town and surrounding areas including White Town, Muthialpet, Lawspet, Reddiarpalayam and Ozhukarai.`,
+    a: `Yes. Respite support is available across South and West Chennai, including Porur, OMR, Sholinganallur, Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar, Vadapalani, West Mambalam and Mylapore.`,
   },
   {
     q: `How does respite care help with caregiver burnout?`,
@@ -135,15 +136,24 @@ const sA = [
 ];
 
 const cA = [
-  `Chennai Town`,
-  `White Town`,
-  `Muthialpet`,
-  `Lawspet`,
-  `Reddiarpalayam`,
-  `Ozhukarai`,
+  `Chennai South`,
+  `Chennai West`,
+  `Porur`,
+  `OMR`,
+  `Sholinganallur`,
+  `Semmancheri`,
+  `Padur`,
+  `Nanganallur`,
+  `Adambakkam`,
+  `Madipakkam`,
+  `Adyar`,
+  `Vadapalani`,
+  `West Mambalam`,
+  `Mylapore`,
 ];
 
 const C_lA = ({ name: e }) => {
+  if (String(e).startsWith("svc-")) return <ServiceIcon name={e} />;
   let t = {
     viewBox: `0 0 24 24`,
     fill: `none`,
@@ -704,7 +714,7 @@ const SoleCaregiver = () => {
               <h2>
                 Respite Care Across<span>{" Chennai"}</span>
               </h2>
-              <p>Supporting family caregivers across Chennai town and surrounding localities.</p>
+              <p>Supporting family caregivers across South and West Chennai.</p>
             </div>
             <div className="sole-area-list">
               {cA.map((e) => (

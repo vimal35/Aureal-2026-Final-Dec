@@ -1317,3 +1317,30 @@
     transition-duration: 0.001ms !important;
   }
 }
+/* Short captions beside the circles: natural left/right alignment, no justify gaps */
+.care-node .node-copy p {
+  text-align: inherit;
+  hyphens: manual;
+}
+
+/* Desktop: larger photo circles so faces read clearly */
+@media (min-width: 1121px) {
+  .care-node {
+    width: 318px;
+    height: 132px;
+  }
+  .node-image {
+    flex-basis: 132px;
+    width: 132px;
+    height: 132px;
+  }
+  .node-art {
+    inset: 9px;
+  }
+  .node-copy {
+    max-width: 172px;
+  }
+  .care-map {
+    margin-bottom: 44px;
+  }
+}

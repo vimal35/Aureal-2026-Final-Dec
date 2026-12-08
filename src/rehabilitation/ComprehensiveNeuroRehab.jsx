@@ -61,7 +61,7 @@ const faqs = [
   },
   {
     q: "Which parts of Chennai are covered for neuro rehab home visits?",
-    a: "Coverage spans Chennai town and surrounding areas including White Town, Muthialpet, Lawspet, Reddiarpalayam, Ozhukarai, and Ariyankuppam.",
+    a: "Coverage spans South and West Chennai, including Porur, OMR, Sholinganallur, Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar, Vadapalani, West Mambalam and Mylapore.",
   },
 ];
 
@@ -135,10 +135,10 @@ export default function ComprehensiveNeuroRehab() {
               <span>Stroke care at home near me Chennai</span>
               <span>Paralysis care Chennai</span>
               <span>Neuro rehab Chennai</span>
-              <span>White Town</span>
-              <span>Lawspet</span>
-              <span>Ozhukarai</span>
-              <span>Ariyankuppam</span>
+              <span>Adyar</span>
+              <span>OMR</span>
+              <span>Porur</span>
+              <span>Mylapore</span>
             </div>
           </div>
 
@@ -198,7 +198,8 @@ export default function ComprehensiveNeuroRehab() {
             <div className="cnr-overview-media">
               <img
                 className="ov-img-1"
-                src="/neuro3.jpg"
+                src="/neuro2.jpg"
+                style={{ objectPosition: "85% 30%" }}
                 alt="Stroke rehabilitation at home"
               />
 

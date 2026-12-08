@@ -56,13 +56,20 @@ const Uk = [
 ];
 
 const Wk = [
-  `Chennai Town`,
-  `White Town`,
-  `Lawspet`,
-  `Muthialpet`,
-  `Reddiarpalayam`,
-  `Ozhukarai`,
-  `Ariyankuppam`,
+  `Chennai South`,
+  `Chennai West`,
+  `Porur`,
+  `OMR`,
+  `Sholinganallur`,
+  `Semmancheri`,
+  `Padur`,
+  `Nanganallur`,
+  `Adambakkam`,
+  `Madipakkam`,
+  `Adyar`,
+  `Vadapalani`,
+  `West Mambalam`,
+  `Mylapore`,
 ];
 
 const Gk = [
@@ -257,7 +264,7 @@ const FamiliesLivingAway = () => {
                 <span className="fla-stat__label">Doctor-Led Care Plans</span>
               </div>
               <div className="fla-stat">
-                <span className="fla-stat__num">7+</span>
+                <span className="fla-stat__num">12+</span>
                 <span className="fla-stat__label">Areas Across Chennai</span>
               </div>
             </div>

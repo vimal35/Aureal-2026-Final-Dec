@@ -1,19 +1,20 @@
 import React, { useState } from "react";
 import "./PerioperativePatients.css";
+import ServiceIcon from "../components/ServiceIcons";
 
 const _k = [
   {
-    icon: `preop`,
+    icon: `svc-preop`,
     title: `Pre-Op Preparation Guidance`,
     text: `Patients and families receive clear preparation guidance ahead of surgery, coordinated with the treating surgical team where relevant.`,
   },
   {
-    icon: `postop`,
+    icon: `svc-postop`,
     title: `Structured Post-Op Recovery Plan`,
     text: `A doctor-led plan covers wound care, medication scheduling, and mobility guidance specific to the surgery performed.`,
   },
   {
-    icon: `pain`,
+    icon: `svc-pain`,
     title: `Pain Management`,
     text: `Pain is actively managed and reviewed by the overseeing physician, rather than left to a fixed, generic schedule.`,
   },
@@ -23,7 +24,7 @@ const _k = [
     text: `Close monitoring during the highest-risk early recovery window helps catch infection or other complications early.`,
   },
   {
-    icon: `physio`,
+    icon: `svc-physio`,
     title: `Coordinated Physiotherapy at Home`,
     text: `Where mobility rehabilitation is needed, physiotherapy at home is coordinated within the same recovery plan, not arranged separately.`,
   },
@@ -82,7 +83,7 @@ const bk = [
   },
   {
     q: `Which areas around Chennai are covered for post-surgery home care?`,
-    a: `Coverage includes Chennai town and surrounding areas such as White Town, Muthialpet, Lawspet, Reddiarpalayam, Ozhukarai, and Ariyankuppam.`,
+    a: `Coverage includes South and West Chennai, including Porur, OMR, Sholinganallur, Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar, Vadapalani, West Mambalam and Mylapore.`,
   },
 ];
 
@@ -106,16 +107,24 @@ const xk = [
 ];
 
 const Sk = [
-  `Chennai Town`,
-  `White Town`,
-  `Muthialpet`,
-  `Lawspet`,
-  `Reddiarpalayam`,
-  `Ozhukarai`,
-  `Ariyankuppam`,
+  `Chennai South`,
+  `Chennai West`,
+  `Porur`,
+  `OMR`,
+  `Sholinganallur`,
+  `Semmancheri`,
+  `Padur`,
+  `Nanganallur`,
+  `Adambakkam`,
+  `Madipakkam`,
+  `Adyar`,
+  `Vadapalani`,
+  `West Mambalam`,
+  `Mylapore`,
 ];
 
 const Ck = ({ name: e }) => {
+  if (String(e).startsWith("svc-")) return <ServiceIcon name={e} />;
   let t = {
     viewBox: `0 0 24 24`,
     fill: `none`,
@@ -314,7 +323,7 @@ const PerioperativePatients = () => {
               This matters most in the first two to three weeks after surgery, when wound care,
               mobility restrictions, and medication management need close, informed attention —
               exactly the window where this doctor-led home recovery plan is most active, across
-              Chennai town and surrounding communes.
+              South and West Chennai.
             </p>
             <div className="periop-areas">
               <span className="periop-areas__title">Areas Covered:</span>

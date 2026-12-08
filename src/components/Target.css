@@ -861,3 +861,17 @@
     transform:rotate(360deg);
   }
 }
+
+/* Icon sits fully below the photo, at the top of the card text (all sizes) */
+.target-section .card-body {
+  padding-top:24px;
+}
+
+.target-section .icon-badge {
+  position:relative;
+  top:auto;
+  right:auto;
+  align-self:flex-start;
+  flex:none;
+  margin-bottom:16px;
+}

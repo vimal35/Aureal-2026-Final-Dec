@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import "./GeriatricPeople.css";
+import ServiceIcon from "../components/ServiceIcons";
 
 const lk = [
   {
@@ -8,7 +9,7 @@ const lk = [
     text: `A physician evaluates the patient's overall health, cognitive status, mobility, and chronic conditions to build one coordinated plan.`,
   },
   {
-    icon: `mobility`,
+    icon: `svc-mobility`,
     title: `Mobility & Fall-Prevention Support`,
     text: `Structured assessment of fall risk and mobility limitations, with a plan to reduce risk in the patient's actual home environment.`,
   },
@@ -23,7 +24,7 @@ const lk = [
     text: `Diabetes, hypertension, arthritis, and other common conditions in elderly patients are managed under one ongoing, doctor-led plan.`,
   },
   {
-    icon: `companionship`,
+    icon: `svc-daily`,
     title: `Daily Living & Companionship`,
     text: `Trained caregiving staff assist with daily routines and provide companionship, working from the same physician-set plan.`,
   },
@@ -82,7 +83,7 @@ const fk = [
   },
   {
     q: `Which areas around Chennai are covered?`,
-    a: `Coverage includes Chennai town and surrounding areas such as White Town, Muthialpet, Lawspet, Reddiarpalayam, Ozhukarai, and Ariyankuppam.`,
+    a: `Coverage includes South and West Chennai, including Porur, OMR, Sholinganallur, Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar, Vadapalani, West Mambalam and Mylapore.`,
   },
   {
     q: `How often is the care plan reviewed?`,
@@ -110,16 +111,24 @@ const pk = [
 ];
 
 const mk = [
-  `Chennai Town`,
-  `White Town`,
-  `Muthialpet`,
-  `Lawspet`,
-  `Reddiarpalayam`,
-  `Ozhukarai`,
-  `Ariyankuppam`,
+  `Chennai South`,
+  `Chennai West`,
+  `Porur`,
+  `OMR`,
+  `Sholinganallur`,
+  `Semmancheri`,
+  `Padur`,
+  `Nanganallur`,
+  `Adambakkam`,
+  `Madipakkam`,
+  `Adyar`,
+  `Vadapalani`,
+  `West Mambalam`,
+  `Mylapore`,
 ];
 
 const C_hk = ({ name: e }) => {
+  if (String(e).startsWith("svc-")) return <ServiceIcon name={e} />;
   let t = {
     viewBox: `0 0 24 24`,
     fill: `none`,
@@ -247,7 +256,7 @@ const GeriatricPeople = () => {
                 <span className="geri-stat__label">ICOPE Framework Aligned</span>
               </div>
               <div className="geri-stat">
-                <span className="geri-stat__num">7+</span>
+                <span className="geri-stat__num">12+</span>
                 <span className="geri-stat__label">Areas Across Chennai</span>
               </div>
             </div>
