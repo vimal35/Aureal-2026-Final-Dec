@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import "./PalliativePatients.css";
-import ServiceIcon from "../components/ServiceIcons";
 
 const Tk = [
   {
