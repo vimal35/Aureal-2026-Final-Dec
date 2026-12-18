@@ -61,7 +61,7 @@ const coordinationFaqs = [
   },
   {
     q: "Is patient coordination available across all of Chennai?",
-    a: "Yes — coordination support is available for patients across South and West Chennai.",
+    a: "Yes — coordination support is available for patients across Chennai town and surrounding areas.",
   },
 ];
 
@@ -152,7 +152,7 @@ export default function PatientCoordination() {
 
                 <div className="pc-float-card pc-float-bottom">
                   <img
-                    src="/slider3.jpg"
+                    src="/support2.jpg"
                     alt="Insurance and paperwork assistance"
                   />
 

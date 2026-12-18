@@ -49,7 +49,7 @@ const faqs = [
   },
   {
     q: "Which parts of Chennai does the doctor-led team cover?",
-    a: "Coverage spans South and West Chennai, including Porur, OMR, Sholinganallur, Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar, Vadapalani, West Mambalam and Mylapore."
+    a: "Coverage spans Chennai's major localities, including Tambaram, Porur, Sholinganallur, Guindy, Velachery, and nearby surrounding areas."
   },
   {
     q: "What happens if my condition changes suddenly?",
@@ -129,26 +129,7 @@ export default function IntegratedDoctorLedTeam() {
   </a>
 </div>
 
-          <div className="idl-trust-mini">
-            <div className="idl-avatars">
-              <img
-                src="/avatar-dr-yogesh.jpg"
-                alt="doctor"
-              />
-              <img
-                src="/avatar-nurse.jpg"
-                alt="nurse"
-              />
-              <img
-                src="/avatar-therapist.jpg"
-                alt="therapist"
-              />
-            </div>
-
-            <span>
-              Doctor-Led Clinical Care for Families Across Chennai
-            </span>
-          </div>
+          
 
         </div>
 

@@ -19,7 +19,6 @@ const nodes = [
     body: "Expert doctor home consultations.",
     accent: "#1f6b47",
     image: "/Specialist Doctor Visits.jpg",
-    position: "35% 50%",
   },
   {
     id: "caregivers",
@@ -46,8 +45,7 @@ const nodes = [
     title: "Integrated Rehabilitation",
     body: "Physiotherapy, speech therapy, OT.",
     accent: "#1f6b47",
-    image: "/well3.jpg",
-    position: "35% 50%",
+    image: "/Integrated Rehabilitation.jpg",
   },
   {
     id: "nutrition",
@@ -109,14 +107,7 @@ function NodeArt({ node }) {
     return <ShieldArt />;
   }
 
-  return (
-    <img
-      src={node.image}
-      alt=""
-      loading="lazy"
-      style={node.position ? { objectPosition: node.position } : undefined}
-    />
-  );
+  return <img src={node.image} alt="" loading="lazy" />;
 }
 
 function BenefitIcon({ type }) {
@@ -228,12 +219,7 @@ function BenefitIcon({ type }) {
 function Care() {
   return (
     <section className="care-section">
-      <div className="care-blob care-blob-top" />
-      <div className="care-blob care-blob-bottom" />
-      <div className="care-dots care-dots-left" />
-      <div className="care-dots care-dots-right" />
-      <div className="care-wave care-wave-left" />
-      <div className="care-wave care-wave-right" />
+      
 
       <div className="care-container">
         <header className="care-heading">
@@ -367,8 +353,8 @@ function Care() {
             <div className="core-disc">
               <div className="core-photo">
                 <img
-                  src="/multi1.jpg"
-                  alt="Doctors reviewing a patient's X-ray together"
+                  src="/sanjayandpatient.png"
+                  alt="Patient receiving compassionate home healthcare"
                 />
                 <div className="core-photo-shine" />
               </div>

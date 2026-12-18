@@ -63,7 +63,7 @@ const homeFaqs = [
   },
   {
     q: "Which parts of Chennai are covered for home nursing care?",
-    a: "Coverage spans South and West Chennai, including Porur, OMR, Sholinganallur, Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar, Vadapalani, West Mambalam and Mylapore.",
+    a: "Coverage spans Chennai town and surrounding areas including Tambaram, Porur, Sholinganallur, Guindy, Velachery, and nearby surrounding areas.",
   },
   {
     q: "What happens if the nurse notices a concerning change in the patient?",

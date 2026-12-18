@@ -10,7 +10,7 @@ const faqs = [
   },
   {
     q: "Can I book a home visit doctor in Chennai through Aureal Healthcare?",
-    a: "Yes — a home visit doctor is available across South and West Chennai, with the same doctor-led record used whether the consultation happens at home or in-clinic."
+    a: "Yes — a home visit doctor is available across Chennai town and the surrounding communes, with the same doctor-led record used whether the consultation happens at home or in-clinic."
   },
   {
     q: "How is this different from booking a single home doctor visit?",
@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: "Which areas of Chennai are covered?",
-    a: "Coverage spans South and West Chennai, including Porur, OMR, Sholinganallur, Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar, Vadapalani, West Mambalam and Mylapore — ask your care coordinator to confirm coverage for your exact address."
+    a: "Coverage spans Chennai's major localities, including Tambaram, Porur, Sholinganallur, Guindy, Velachery, and nearby surrounding areas."
   },
   {
     q: "How quickly can a multi-specialty consultation be arranged?",
@@ -102,69 +102,54 @@ export default function MultiSpecialtyConsultations() {
   </a>
 </div>
 
-          <div className="msc-trust-row">
-            <div className="avatars">
-              <img
-                src="/avatar-dr-sanjay.jpg"
-                alt="doctor"
-              />
-              <img
-                src="/avatar-dr-ratna.jpg"
-                alt="doctor"
-              />
-              <img
-                src="/avatar-dr-anoop.jpg"
-                alt="doctor"
-              />
-            </div>
-
-            <p>
-              Trusted by families across Chennai & Pondicherry
-            </p>
-          </div>
+          
         </div>
 
-        <div className="msc-hero-visual">
-          <div className="msc-image-card main">
-            <img
-              src="/multi1.jpg"
-              alt="Doctor led multi-specialty consultation in Chennai"
-            />
+        
+<div className="msc-hero-visual">
+  <div className="msc-image-card main">
+    <img
+      src="/multi1.jpg"
+      alt="Doctor led multi-specialty consultation in Chennai"
+    />
 
-            <div className="msc-float-card top">
-              <div className="icon">🩺</div>
-              <div>
-                <strong>One Shared Record</strong>
-                <span>No repeated history</span>
-              </div>
-            </div>
+    {/* TOP OVERLAY CARD */}
+    <div className="msc-float-card top">
+      <div className="icon">🩺</div>
+      <div>
+        <strong>One Shared Record</strong>
+        <span>No repeated history</span>
+      </div>
+    </div>
 
-            <div className="msc-float-card bottom">
-              <div className="icon green">✓</div>
-              <div>
-                <strong>Physician-Owned Plan</strong>
-                <span>Single point of accountability</span>
-              </div>
-            </div>
-          </div>
+    {/* BOTTOM OVERLAY CARD */}
+    <div className="msc-float-card bottom">
+      <div className="icon green">✓</div>
+      <div>
+        <strong>Physician-Owned Plan</strong>
+        <span>Single point of accountability</span>
+      </div>
+    </div>
+  </div>
 
-          <div className="msc-stats">
-            <div>
-              <b>20+</b>
-              <span>Specialties</span>
-            </div>
+  <div className="msc-stats">
+    <div>
+      <b>20+</b>
+      <span>Specialties</span>
+    </div>
 
-            <div>
-              <b>1</b>
-              <span>Unified Record</span>
-            </div>
+    <div>
+      <b>1</b>
+      <span>Unified Record</span>
+    </div>
 
-            <div>
-              <b>24/7</b>
-              <span>Initial Triage</span>
-            </div>
-          </div>
-        </div>
+    <div>
+      <b>24/7</b>
+      <span>Initial Triage</span>
+    </div>
+  </div>
+</div>
+
       </section>
 
       {/* OVERVIEW */}
@@ -205,13 +190,7 @@ export default function MultiSpecialtyConsultations() {
               </div>
 
               <p className="msc-p small">
-                The specialist network is accessible either at home or
-                in-clinic, with the same doctor-led record following the
-                patient regardless of where the consultation happens — a
-                distinction that matters across Porur, OMR, Sholinganallur,
-                Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar,
-                Vadapalani, West Mambalam and Mylapore, where travel itself can be a barrier to getting
-                the right care quickly.
+               The specialist network is accessible either at home or in-clinic, with the same doctor-led record following the patient regardless of where the consultation happens — a distinction that matters across Tambaram, Porur, Sholinganallur, Guindy, Velachery, and nearby Chennai areas, where travel itself can be a barrier to getting the right care quickly.
               </p>
             </div>
 
@@ -350,8 +329,8 @@ export default function MultiSpecialtyConsultations() {
                 <h4>Consultation Delivery</h4>
 
                 <p>
-                  Consultations happen at home or in-clinic across South
-                  and West Chennai, based on the patient's condition
+                  Consultations happen at home or in-clinic across Chennai
+                  and surrounding communes, based on the patient's condition
                   and preference.
                 </p>
               </div>
@@ -403,7 +382,7 @@ export default function MultiSpecialtyConsultations() {
                 exists specifically to close that gap — one physician-owned
                 care plan, one shared record, and every specialist working
                 inside the same coordinated structure, whether the patient is
-                seen in Adyar, OMR, Porur or anywhere across South and West Chennai.
+                seen in Chennai town or in the surrounding communes.
               </p>
 
               <ul className="msc-check-list">
@@ -415,8 +394,8 @@ export default function MultiSpecialtyConsultations() {
               </ul>
 
               <div className="msc-note">
-                Wherever the patient is seen across South and West Chennai
-                — coordination stays intact.
+                Whether the patient is seen in Chennai town or surrounding
+                communes — coordination stays intact.
               </div>
             </div>
 

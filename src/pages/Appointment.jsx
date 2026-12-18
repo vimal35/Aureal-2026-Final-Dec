@@ -12,6 +12,8 @@ gsap.registerPlugin(ScrollTrigger);
 
 const Appointment = () => {
   const pageRef = useRef(null);
+  const cursorRef = useRef(null);
+  const cursorDotRef = useRef(null);
   const heroRef = useRef(null);
   const heroPinRef = useRef(null);
   const stepsRef = useRef(null);
@@ -45,6 +47,22 @@ const Appointment = () => {
     }
 
     const ctx = gsap.context(() => {
+      const cursor = cursorRef.current;
+      const dot = cursorDotRef.current;
+      const isTouch = window.matchMedia("(pointer: coarse)").matches;
+
+      if (cursor && dot && !isTouch && !reduceMotion) {
+        gsap.set([cursor, dot], { xPercent: -50, yPercent: -50 });
+        const move = (e) => {
+          gsap.to(cursor, { x: e.clientX, y: e.clientY, duration: 0.55, ease: "power3.out" });
+          gsap.to(dot, { x: e.clientX, y: e.clientY, duration: 0.1 });
+        };
+        window.addEventListener("mousemove", move);
+      } else if (cursor) {
+        cursor.style.display = "none";
+        if (dot) dot.style.display = "none";
+      }
+
       gsap.set(".apt-hero-title-line", { y: 70, opacity: 0, filter: "blur(12px)" });
 
       const heroTl = gsap.timeline({ delay: 0.12 });
@@ -253,6 +271,8 @@ const Appointment = () => {
 
   return (
     <div className="apt-page" ref={pageRef}>
+      <div className="apt-cursor" ref={cursorRef}></div>
+      <div className="apt-cursor-dot" ref={cursorDotRef}></div>
 
       {/* HERO SECTION WITH ADVANCED ZOOM-OUT & 2-LINE BALANCED HEADING */}
       <section className="apt-hero" ref={heroRef}>

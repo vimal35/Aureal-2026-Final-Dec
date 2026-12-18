@@ -34,7 +34,7 @@ const ambulanceServices = [
   {
     icon: "📍",
     title: "Local Area Coverage",
-    desc: "Transfer coordination covers South and West Chennai, reducing delays for patients across the city's busy neighbourhoods.",
+    desc: "Transfer coordination covers Chennai town and surrounding communes, reducing delays for patients outside the immediate town center.",
     tag: "Chennai Coverage",
   },
 ];
@@ -53,8 +53,8 @@ const ambulanceFaqs = [
     a: "Relevant clinical summaries are shared with the receiving facility or team as part of the coordinated transfer process, maintaining continuity rather than starting from zero.",
   },
   {
-    q: "Which areas of Chennai does transfer support cover?",
-    a: "Yes — transfer coordination covers South and West Chennai, including Porur, OMR, Sholinganallur, Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar, Vadapalani, West Mambalam and Mylapore; confirm exact coverage with your care coordinator.",
+    q: "Is transfer support available outside Chennai town?",
+    a: "Yes — transfer coordination covers Chennai town and surrounding communes including Ozhukarai, Ariyankuppam, and Villianur; confirm exact coverage with your care coordinator.",
   },
   {
     q: "What is the difference between emergency and non-emergency transfer?",

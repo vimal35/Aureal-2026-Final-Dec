@@ -130,7 +130,7 @@ const faqs = [
   },
   {
     q: "Which parts of Chennai are covered for elderly wellness visits?",
-    a: "Coverage spans South and West Chennai, including Porur, OMR, Sholinganallur, Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar, Vadapalani, West Mambalam and Mylapore.",
+    a: "Coverage spans Chennai town and surrounding areas including Tambaram, Porur, Sholinganallur, Guindy, Velachery, and nearby surrounding areas.",
   },
   {
     q: "What happens if a wellness check-in identifies a concerning change?",
@@ -140,20 +140,11 @@ const faqs = [
 
 const locationTags = [
   "Elderly home care Chennai",
-  "Chennai South",
-  "Chennai West",
-  "Porur",
-  "OMR",
-  "Sholinganallur",
-  "Semmancheri",
-  "Padur",
-  "Nanganallur",
-  "Adambakkam",
-  "Madipakkam",
-  "Adyar",
-  "Vadapalani",
-  "West Mambalam",
-  "Mylapore",
+  "Tambaram",
+"Porur",
+"Sholinganallur",
+"Guindy",
+"Velachery",
 ];
 
 const peopleAlsoAsk = [
@@ -267,7 +258,7 @@ export default function WellnessPreventiveCare() {
           <div className="wpc-hero-visual">
             <div className="wpc-arch">
               <img
-                src="/aboutus02.jpg"
+                src="/well1.jpg"
                 alt="Doctor providing elderly wellness care at home in Chennai"
               />
             </div>
@@ -290,15 +281,12 @@ export default function WellnessPreventiveCare() {
                 </svg>
               </div>
 
-              <div>
-                <b>Doctor-Led Preventive Care</b>
-                <p>Concerning trends escalated for physician review</p>
-              </div>
+              
             </div>
 
             <div className="wpc-float br">
               <img
-                src="/avatar-elder.jpg"
+                src="https://images.pexels.com/photos/8844387/pexels-photo-8844387.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=200&h=200"
                 alt="Elderly wellness monitoring and preventive care"
               />
 

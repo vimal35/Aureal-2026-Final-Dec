@@ -77,7 +77,7 @@ const targets = [
     route: `/PalliativePatients`,
   },
   {
-    img: `/Longevity1.jpg`,
+    img: `/abouts4.jpg`,
     icon: (
       <svg
         width="26"
@@ -127,7 +127,7 @@ const targets = [
     route: `/FamiliesLivingAway`,
   },
   {
-    img: `/slider1.jpg`,
+    img: `/abouts6.jpg`,
     icon: (
       <svg
         width="26"
@@ -152,7 +152,7 @@ const targets = [
     route: `/LivingAlone`,
   },
   {
-    img: `/sole1.jpg`,
+    img: `/abouts7.jpg`,
     icon: (
       <svg
         width="26"

@@ -175,7 +175,7 @@ const MODULES_DATA = [
     title: 'Ophthalmology',
     description:
       'Complete eye care from routine vision correction to advanced surgical intervention, delivered with precision diagnostic imaging.',
-    image: '/ophthalmology.jpg',
+    image: '/modules6.jpg',
     icon: Eye,
     badge: 'PRECISION',
     stats: [
@@ -357,7 +357,7 @@ const MODULES_DATA = [
     title: 'Physical Medicine and Rehabilitation',
     description:
       'Structured rehabilitation for physical impairment and disability, restoring function through goal-driven, multidisciplinary therapy.',
-    image: '/neuro1.jpg',
+    image: '/modules13.jpg',
     icon: Dumbbell,
     badge: 'COMPREHENSIVE',
     stats: [

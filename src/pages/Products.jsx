@@ -158,7 +158,7 @@ const pharmacyProducts = [
       "Fast-acting antipyretic and analgesic tablets for fever, headache and mild to moderate pain relief. Strip of 15 film-coated tablets.",
     price: "₹35",
     image:
-      "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1585435557343-3b092031d4c1?auto=format&fit=crop&w=900&q=85",
     certification: "Drug License Verified",
     features: ["Strip of 15", "Fast Relief", "FSSAI Approved"],
   },
@@ -170,7 +170,7 @@ const pharmacyProducts = [
       "Broad-spectrum antibiotic capsules prescribed for bacterial infections of the respiratory tract, ear, nose and throat. Pack of 10 capsules.",
     price: "₹120",
     image:
-      "https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&w=900&q=85",
+      "https://images.unsplash.com/photo-1550572017-edd951aa8f11?auto=format&fit=crop&w=900&q=85",
     certification: "Rx Prescription Required",
     features: ["10 Capsules", "Broad Spectrum", "GMP Certified"],
   },

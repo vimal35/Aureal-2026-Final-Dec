@@ -61,7 +61,7 @@ const faqs = [
   },
   {
     q: "Which parts of Chennai are covered for neuro rehab home visits?",
-    a: "Coverage spans South and West Chennai, including Porur, OMR, Sholinganallur, Semmancheri, Padur, Nanganallur, Adambakkam, Madipakkam, Adyar, Vadapalani, West Mambalam and Mylapore.",
+    a: "Coverage spans Chennai and its surrounding areas, including Tambaram, Porur, Sholinganallur, Guindy, Velachery, and nearby localities.",
   },
 ];
 
@@ -135,10 +135,11 @@ export default function ComprehensiveNeuroRehab() {
               <span>Stroke care at home near me Chennai</span>
               <span>Paralysis care Chennai</span>
               <span>Neuro rehab Chennai</span>
-              <span>Adyar</span>
-              <span>OMR</span>
-              <span>Porur</span>
-              <span>Mylapore</span>
+              <span>Tambaram</span>
+<span>Porur</span>
+<span>Sholinganallur</span>
+<span>Guindy</span>
+<span>Velachery</span>
             </div>
           </div>
 
@@ -198,8 +199,7 @@ export default function ComprehensiveNeuroRehab() {
             <div className="cnr-overview-media">
               <img
                 className="ov-img-1"
-                src="/neuro2.jpg"
-                style={{ objectPosition: "85% 30%" }}
+                src="/neuro3.jpg"
                 alt="Stroke rehabilitation at home"
               />
 

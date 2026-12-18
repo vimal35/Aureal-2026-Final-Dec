@@ -331,7 +331,7 @@ const Testimonials = () => {
               <div className="tst-google-info">
                 <span className="tst-google-title">Google Reviews</span>
                 <span className="tst-google-rating">
-                  <strong>4.9</strong>
+                  <strong>5.0</strong>
                   <span className="tst-google-stars">
                     {[...[, , , , ,]].map((e, t) => (
                       <Star key={t} />
