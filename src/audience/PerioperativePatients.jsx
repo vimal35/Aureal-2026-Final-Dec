@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import "./PerioperativePatients.css";
-import ServiceIcon from "../components/ServiceIcons";
 
 const _k = [
   {
