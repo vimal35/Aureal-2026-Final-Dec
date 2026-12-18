@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import "./SoleCaregiver.css";
-import ServiceIcon from "../components/ServiceIcons";
 
 const rA = [
   {
