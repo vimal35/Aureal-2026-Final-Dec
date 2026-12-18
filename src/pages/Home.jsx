@@ -20,12 +20,13 @@ function Home() {
       <HomeHero />
 
       <Partner />
+      <Care />
       <MainServices />
       <Why />
       <Slider />
       {/* <Programs /> */}
         <Team />
-        <Care />
+        
       <Testimonials />
       <FAQ />
       <Emerycontact />
