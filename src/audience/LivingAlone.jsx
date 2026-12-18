@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import "./LivingAlone.css";
-import ServiceIcon from "../components/ServiceIcons";
 
 const Yk = [
   {
